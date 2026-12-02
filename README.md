@@ -1,11 +1,11 @@
 # Autonomous AI Agents and Automation
 
-Selected private projects explore document intake, human review, and task automation. This showcase presents their architecture without publishing customer records, credentials, operational endpoints, or private source code.
+This showcase covers a document-reconciliation workbench and a Hebrew appointment-scheduling prototype. The examples focus on intake, structured decisions, human review, and action logging.
 
 ## Selected work
 
 - **ReconBot IL:** A pre accounting workflow that ingests documents, uses OCR and structured extraction, reconciles transactions, and routes uncertain cases to an accountant review interface. The local project contains a regression harness and import bundle generation.
-- **Appointment assistant:** A Hebrew language WhatsApp scheduling prototype with tool calls, booking confirmation, slot checks, and a mock calendar view.
+- **Appointment assistant:** A Hebrew scheduling prototype with a WhatsApp-ready webhook, booking confirmation, slot checks, and a mock calendar.
 
 ## Workflow
 
@@ -38,4 +38,3 @@ An uncertain match is sent to a reviewer; the action and decision are logged.
 ```
 
 Public showcase repository. Source code is maintained privately.
-
